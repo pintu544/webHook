@@ -47,7 +47,7 @@ app.get("/health", (req, res) => {
   res.json({
     status: "healthy",
     timestamp: new Date().toISOString(),
-    user: "pintu",
+    user: "maintainer",
   });
 });
 

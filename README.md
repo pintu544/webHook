@@ -1,5 +1,5 @@
 # Image Processing Webhook Server
-**Created By:** pintu  
+**Created By:** maintainer  
 **Last Updated:** 2025-02-18 16:30:10 UTC
 
 ## Overview
@@ -71,7 +71,7 @@ docker run -p 3001:3001 -d image-processing-webhook
   "requestId": "a145d70a-8987-4b23-b078-cf9004cc6eb9",
   "status": "completed",
   "timestamp": "2025-02-18T16:30:10Z",
-  "user": "pintu"
+  "user": "maintainer"
 }
 ```
 
@@ -102,7 +102,7 @@ docker run -p 3001:3001 -d image-processing-webhook
 {
   "status": "healthy",
   "timestamp": "2025-02-18T16:30:10Z",
-  "user": "pintu"
+  "user": "maintainer"
 }
 ```
 
@@ -116,7 +116,7 @@ curl -X POST http://localhost:3001/webhook \
     "requestId": "test-123",
     "status": "completed",
     "timestamp": "2025-02-18T16:30:10Z",
-    "user": "pintu"
+    "user": "maintainer"
   }'
 ```
 
